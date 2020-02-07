@@ -10,6 +10,12 @@ use it in combination with 'onResourceStart' or whenever else you need it.
 
 > TriggerEvent("LBase:db.create()", resourceName)
 
+you can use GetCurrentResourceName() as well. 
+
+> TriggerEvent("LBase:db.create()", GetCurrentResourceName())
+
+this replaces the variable directly with the current resource name, you're working with atm.
+
 # example
 
 `
