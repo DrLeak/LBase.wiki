@@ -6,13 +6,17 @@ The "on Resource Start" event is used to create the database.
 
 you'll need to paste this into your server script code.
 
+use it in combination with 'onResourceStart' or whenever else you need it.
 
-> AddEventHandler("onResourceStart", function(resourceName)
->
->	if (GetCurrentResourceName() == resourceName) then
->
->		TriggerEvent("LBase:db.create()", resourceName)
->
->	end
->
-> end)
+> TriggerEvent("LBase:db.create()", resourceName)
+
+# example
+
+`
+AddEventHandler("onResourceStart", function(resourceName)
+	if (GetCurrentResourceName() == resourceName) then
+		TriggerEvent("LBase:db.create()", resourceName)
+	end
+end)
+`
+
