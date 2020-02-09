@@ -17,7 +17,8 @@ the value can be a string a number or a table.
 
 or
 
-`TriggerEvent("LBase:db.GET()", "valid resourcename", "identifications")`
+`TriggerEvent("LBase:db.GET()", "valid resourcename", "owned_vehicles")`
+etc.
 
 # attention
 
