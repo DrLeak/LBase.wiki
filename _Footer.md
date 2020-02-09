@@ -1,1 +1,1 @@
-jump to the start 
+jump to the start [here](https://github.com/DrLeak/LBase/wiki)
