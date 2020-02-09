@@ -8,13 +8,10 @@ you'll need to paste this into your server script code.
 
 use it in combination with 'onResourceStart' or whenever else you need it.
 
-> TriggerEvent("LBase:db.create()", resourceName)
+`TriggerEvent("LBase:db.create()", resourceName*)`
 
-you can use GetCurrentResourceName() as well. 
+`resourceName*` can either be a string that bears the name of a valid resource, or can be replaced by GetCurrentResourceName(), insofar as the database of the same script is to be used by retrieving the information.
 
-> TriggerEvent("LBase:db.create()", GetCurrentResourceName())
-
-this replaces the variable directly with the current resource name, you're working with atm.
 
 # example
 
