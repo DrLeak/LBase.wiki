@@ -23,4 +23,4 @@ etc.
 # attention
 
 db.GET() cannot return the value that you request. You need for this a 'Listener' Event.
-So how do I listen on the db.GET() event? --> someurlthatdoesnotexistyet
+So how do I listen on the db.GET() event? --> [db.LISTEN()](https://github.com/DrLeak/LBase/wiki/db.LISTEN())
